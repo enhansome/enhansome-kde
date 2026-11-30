@@ -21,7 +21,7 @@
                 "open_issues": 1,
                 "owner": "Agundur-KDE",
                 "repo": "KCast",
-                "stars": 59,
+                "stars": 60,
                 "topics": [
                   "chromecast",
                   "kde",
@@ -366,8 +366,8 @@
                     "id": 586101119,
                     "language": "TypeScript",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-28T09:07:12Z",
-                    "open_issues": 79,
+                    "last_commit": "2026-11-29T10:28:58Z",
+                    "open_issues": 76,
                     "owner": "peterfajdiga",
                     "repo": "karousel",
                     "stars": 1206,
@@ -1169,7 +1169,7 @@
                     "open_issues": 29,
                     "owner": "EliverLara",
                     "repo": "Sweet-kde",
-                    "stars": 257,
+                    "stars": 259,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -1299,7 +1299,7 @@
                     "open_issues": 0,
                     "owner": "efskap",
                     "repo": "XBoomer",
-                    "stars": 116,
+                    "stars": 115,
                     "topics": [
                       "aurorae-theme",
                       "boomer",
@@ -1321,7 +1321,7 @@
                     "id": 44812667,
                     "language": "SCSS",
                     "license": null,
-                    "last_commit": "2026-11-28T10:43:31Z",
+                    "last_commit": "2026-11-29T18:46:02Z",
                     "open_issues": 0,
                     "owner": "KDE",
                     "repo": "breeze-gtk",
@@ -1378,10 +1378,10 @@
                     "language": "Shell",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-22T00:17:19Z",
-                    "open_issues": 618,
+                    "open_issues": 621,
                     "owner": "PapirusDevelopmentTeam",
                     "repo": "papirus-icon-theme",
-                    "stars": 8231,
+                    "stars": 8232,
                     "topics": [
                       "icon-theme",
                       "icons",
@@ -1450,7 +1450,7 @@
                     "open_issues": 105,
                     "owner": "vinceliuice",
                     "repo": "Tela-icon-theme",
-                    "stars": 1903,
+                    "stars": 1904,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -1763,7 +1763,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:45:59.167Z",
+    "last_updated": "2026-11-30T04:17:19.893Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome apps, extensions, modules, themes and tools for the KDE Desktop Environment.",
@@ -1775,7 +1775,7 @@
       "open_issues": 4,
       "owner": "francoism90",
       "repo": "awesome-kde",
-      "stars": 893,
+      "stars": 894,
       "topics": [
         "applications",
         "awesome",

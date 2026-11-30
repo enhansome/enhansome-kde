@@ -56,7 +56,7 @@ Tip: An overview of the most used KDE community apps are listed on the [official
 
 ### Multimedia
 
-* [KCast](https://github.com/Agundur-KDE/KCast) ⭐ 59 | 🐛 1 | 🌐 QML | 📅 2026-11-15 - A Plasma 6 widget to cast video files or YouTube URLs to a Chromecast device.
+* [KCast](https://github.com/Agundur-KDE/KCast) ⭐ 60 | 🐛 1 | 🌐 QML | 📅 2026-11-15 - A Plasma 6 widget to cast video files or YouTube URLs to a Chromecast device.
 * [Chordist](https://github.com/RitwickVerma/chordist) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - A Plasma 6 widget that shows the chords, tab, synced lyrics and fingerings for whatever is playing, in step with the song.
 * [Amarok](https://amarok.kde.org/) - Amarok is a powerful music player for Linux, Unix and Windows with an intuitive interface 📌.
 * [Elisa](https://elisa.kde.org/) - A music player developed by the KDE community that strives to be simple and nice to use 📌.
@@ -136,7 +136,7 @@ Note: Customizations quickly become outdated, it is recommended to look in the [
 #### Extensions
 
 * [Kvantum](https://github.com/tsujan/Kvantum) ⭐ 2,056 | 🐛 0 | 🌐 C++ | 📅 2026-11-25 - An SVG-based theme engine for Qt4/Qt5, KDE and LXQt, with an emphasis on elegance, usability and practicality.
-* [Karousel](https://github.com/peterfajdiga/karousel) ⭐ 1,206 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-28 - KWin tiling script with scrolling. Works especially well with ultrawide screens.
+* [Karousel](https://github.com/peterfajdiga/karousel) ⭐ 1,206 | 🐛 76 | 🌐 TypeScript | 📅 2026-11-29 - KWin tiling script with scrolling. Works especially well with ultrawide screens.
 * [Window AppMenu Applet](https://github.com/psifidotos/applet-window-appmenu) ⭐ 412 | 🐛 26 | 🌐 C++ | 📅 2024-07-11 - **Plasma 5** applet in order to show the window appmenu.
 * [Dynamic Wallpaper Engine](https://github.com/zzag/plasma5-wallpapers-dynamic) ⭐ 386 | 🐛 22 | 🌐 C++ | 📅 2026-08-31 - A wallpaper plugin that continuously updates the desktop background based on the current time in your location.
 * [Window Title Applet](https://github.com/psifidotos/applet-window-title/) ⭐ 248 | 🐛 27 | 🌐 QML | 📅 2024-07-11 - **Plasma 5** applet that shows the current window title and icon in your panels.
@@ -180,21 +180,21 @@ Note: Customizations quickly become outdated, it is recommended to look in the [
 #### Qt and GTK+ Applications Appearance
 
 * [SierraBreeze](https://github.com/ishovkun/SierraBreeze) ⭐ 354 | 🐛 35 | 🌐 C++ | 📅 2021-11-12 - OSX-like window decoration for KDE Plasma written in C++.
-* [Sweet KDE](https://github.com/EliverLara/Sweet-kde) ⭐ 257 | 🐛 29 | 📅 2025-04-25 - A dark and modern theme for KDE plasma.
+* [Sweet KDE](https://github.com/EliverLara/Sweet-kde) ⭐ 259 | 🐛 29 | 📅 2025-04-25 - A dark and modern theme for KDE plasma.
 * [BreezeEnhanced](https://github.com/tsujan/BreezeEnhanced) ⭐ 214 | 🐛 0 | 🌐 C++ | 📅 2026-10-30 - A fork of KDE Breeze decoration with additional options.
 * [BreezeBlurred](https://github.com/alex47/BreezeBlurred) ⚠️ Archived - A fork of KDE Breeze window decoration written in Qt C++.
 * [Akava-Kv](https://github.com/Akava-Design/Akava-Kv) ⭐ 194 | 🐛 7 | 📅 2023-03-02 - User oriented Kvantum theme for KDE.
 * [KDE-Rounded-Corners](https://github.com/alex47/KDE-Rounded-Corners) ⚠️ Archived - Rounds the corners of your windows.
 * [Breeze10](https://github.com/fauzie811/Breeze10) ⭐ 124 | 🐛 8 | 🌐 C++ | 📅 2025-11-29 - A Windows 10 style windows decoration for KDE Plasma.
-* [XBoomer](https://github.com/efskap/XBoomer) ⭐ 116 | 🐛 0 | 📅 2019-11-23 - XP Window Decorations for KDE Plasma.
-* [breeze-gtk](https://github.com/KDE/breeze-gtk) ⭐ 90 | 🐛 0 | 🌐 SCSS | 📅 2026-11-28 - A GTK Theme Built to Match KDE's Breeze 📌.
+* [XBoomer](https://github.com/efskap/XBoomer) ⭐ 115 | 🐛 0 | 📅 2019-11-23 - XP Window Decorations for KDE Plasma.
+* [breeze-gtk](https://github.com/KDE/breeze-gtk) ⭐ 90 | 🐛 0 | 🌐 SCSS | 📅 2026-11-29 - A GTK Theme Built to Match KDE's Breeze 📌.
 * [Chrome-KDE5BreezeDark](https://github.com/pdeljanov/Chrome-KDE5BreezeDark) ⭐ 22 | 🐛 0 | 📅 2021-09-05 - A theme for Chrome on KDE5 when using the Breeze Dark window decoration.
 
 #### Icons
 
-* [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) ⭐ 8,231 | 🐛 618 | 🌐 Shell | 📅 2026-11-22 - Material icon theme, initially based on Paper.
+* [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) ⭐ 8,232 | 🐛 621 | 🌐 Shell | 📅 2026-11-22 - Material icon theme, initially based on Paper.
 * [La Capitaine](https://github.com/keeferrourke/la-capitaine-icon-theme) ⭐ 1,999 | 🐛 112 | 🌐 Shell | 📅 2021-11-25 - Icon pack with inspiration taken from the latest iterations of macOS and Google's Material Design.
-* [Tela](https://github.com/vinceliuice/Tela-icon-theme) ⭐ 1,903 | 🐛 105 | 🌐 Shell | 📅 2026-08-10 - A flat colorful Design icon theme.
+* [Tela](https://github.com/vinceliuice/Tela-icon-theme) ⭐ 1,904 | 🐛 105 | 🌐 Shell | 📅 2026-08-10 - A flat colorful Design icon theme.
 * [Candy](https://github.com/EliverLara/candy-icons) ⭐ 1,340 | 🐛 151 | 📅 2026-10-26 - Sweet gradient icons.
 * [Zafiro](https://github.com/zayronxio/Zafiro-icons) ⭐ 465 | 🐛 21 | 🌐 Shell | 📅 2024-11-05 - Minimalist icons created with the flat-desing technique, utilizing washed out colors and always accompanied by white. The priority is simplicity.
 * [Flatery](https://github.com/cbrnix/Flatery) ⭐ 327 | 🐛 6 | 🌐 Shell | 📅 2022-03-18 - Icon theme for Linux in flat style.
@@ -249,4 +249,4 @@ Note: Customizations quickly become outdated, it is recommended to look in the [
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
