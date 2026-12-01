@@ -21,7 +21,7 @@
                 "open_issues": 1,
                 "owner": "Agundur-KDE",
                 "repo": "KCast",
-                "stars": 60,
+                "stars": 58,
                 "topics": [
                   "chromecast",
                   "kde",
@@ -89,8 +89,8 @@
                 "id": 1271668766,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T12:59:42Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T11:01:36Z",
+                "open_issues": 6,
                 "owner": "TimInTech",
                 "repo": "blitztext-linux",
                 "stars": 14,
@@ -345,11 +345,11 @@
                     "id": 22761923,
                     "language": "C++",
                     "license": null,
-                    "last_commit": "2026-11-25T19:36:21Z",
+                    "last_commit": "2026-11-30T18:46:28Z",
                     "open_issues": 0,
                     "owner": "tsujan",
                     "repo": "Kvantum",
-                    "stars": 2056,
+                    "stars": 2057,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -454,7 +454,7 @@
                     "id": 1203582717,
                     "language": "C++",
                     "license": null,
-                    "last_commit": "2026-11-28T08:07:48Z",
+                    "last_commit": "2026-11-30T16:20:29Z",
                     "open_issues": 2,
                     "owner": "ruizhi-lab",
                     "repo": "latte-dock-ng",
@@ -479,7 +479,7 @@
                     "open_issues": 15,
                     "owner": "isac322",
                     "repo": "krema",
-                    "stars": 85,
+                    "stars": 84,
                     "topics": [
                       "accessibility",
                       "cpp",
@@ -788,7 +788,7 @@
                     "open_issues": 81,
                     "owner": "vinceliuice",
                     "repo": "WhiteSur-kde",
-                    "stars": 1322,
+                    "stars": 1323,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -809,7 +809,7 @@
                     "open_issues": 31,
                     "owner": "PapirusDevelopmentTeam",
                     "repo": "arc-kde",
-                    "stars": 938,
+                    "stars": 937,
                     "topics": [
                       "arc",
                       "arc-dark",
@@ -945,7 +945,7 @@
                     "open_issues": 33,
                     "owner": "vinceliuice",
                     "repo": "McMojave-kde",
-                    "stars": 263,
+                    "stars": 262,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -1109,7 +1109,7 @@
                     "open_issues": 0,
                     "owner": "DeadIndian",
                     "repo": "fastfetch-kde-splash",
-                    "stars": 6,
+                    "stars": 7,
                     "topics": [
                       "fastfetch",
                       "kde",
@@ -1321,7 +1321,7 @@
                     "id": 44812667,
                     "language": "SCSS",
                     "license": null,
-                    "last_commit": "2026-11-29T18:46:02Z",
+                    "last_commit": "2026-12-01T08:36:40Z",
                     "open_issues": 0,
                     "owner": "KDE",
                     "repo": "breeze-gtk",
@@ -1378,10 +1378,10 @@
                     "language": "Shell",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-22T00:17:19Z",
-                    "open_issues": 621,
+                    "open_issues": 622,
                     "owner": "PapirusDevelopmentTeam",
                     "repo": "papirus-icon-theme",
-                    "stars": 8232,
+                    "stars": 8235,
                     "topics": [
                       "icon-theme",
                       "icons",
@@ -1450,7 +1450,7 @@
                     "open_issues": 105,
                     "owner": "vinceliuice",
                     "repo": "Tela-icon-theme",
-                    "stars": 1904,
+                    "stars": 1905,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -1468,7 +1468,7 @@
                     "language": null,
                     "license": "GPL-3.0",
                     "last_commit": "2026-10-26T21:13:50Z",
-                    "open_issues": 151,
+                    "open_issues": 154,
                     "owner": "EliverLara",
                     "repo": "candy-icons",
                     "stars": 1340,
@@ -1551,7 +1551,7 @@
                     "open_issues": 17,
                     "owner": "keeferrourke",
                     "repo": "capitaine-cursors",
-                    "stars": 1261,
+                    "stars": 1263,
                     "topics": [
                       "breeze",
                       "capitaine-cursors",
@@ -1763,7 +1763,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:17:19.893Z",
+    "last_updated": "2026-12-01T11:53:46.216Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome apps, extensions, modules, themes and tools for the KDE Desktop Environment.",
@@ -1772,10 +1772,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-22T07:15:17Z",
-      "open_issues": 4,
+      "open_issues": 3,
       "owner": "francoism90",
       "repo": "awesome-kde",
-      "stars": 894,
+      "stars": 895,
       "topics": [
         "applications",
         "awesome",
