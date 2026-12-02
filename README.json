@@ -137,7 +137,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-03-26T15:31:47Z",
-                "open_issues": 43,
+                "open_issues": 44,
                 "owner": "oskarsh",
                 "repo": "Yin-Yang",
                 "stars": 706,
@@ -349,7 +349,7 @@
                     "open_issues": 0,
                     "owner": "tsujan",
                     "repo": "Kvantum",
-                    "stars": 2057,
+                    "stars": 2058,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -370,7 +370,7 @@
                     "open_issues": 76,
                     "owner": "peterfajdiga",
                     "repo": "karousel",
-                    "stars": 1206,
+                    "stars": 1208,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -454,7 +454,7 @@
                     "id": 1203582717,
                     "language": "C++",
                     "license": null,
-                    "last_commit": "2026-11-30T16:20:29Z",
+                    "last_commit": "2026-12-02T16:09:47Z",
                     "open_issues": 2,
                     "owner": "ruizhi-lab",
                     "repo": "latte-dock-ng",
@@ -476,7 +476,7 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-10T13:30:49Z",
-                    "open_issues": 15,
+                    "open_issues": 16,
                     "owner": "isac322",
                     "repo": "krema",
                     "stars": 84,
@@ -788,7 +788,7 @@
                     "open_issues": 81,
                     "owner": "vinceliuice",
                     "repo": "WhiteSur-kde",
-                    "stars": 1323,
+                    "stars": 1324,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:02.631Z"
@@ -809,7 +809,7 @@
                     "open_issues": 31,
                     "owner": "PapirusDevelopmentTeam",
                     "repo": "arc-kde",
-                    "stars": 937,
+                    "stars": 938,
                     "topics": [
                       "arc",
                       "arc-dark",
@@ -1321,7 +1321,7 @@
                     "id": 44812667,
                     "language": "SCSS",
                     "license": null,
-                    "last_commit": "2026-12-01T08:36:40Z",
+                    "last_commit": "2026-12-01T19:17:12Z",
                     "open_issues": 0,
                     "owner": "KDE",
                     "repo": "breeze-gtk",
@@ -1378,10 +1378,10 @@
                     "language": "Shell",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-22T00:17:19Z",
-                    "open_issues": 622,
+                    "open_issues": 623,
                     "owner": "PapirusDevelopmentTeam",
                     "repo": "papirus-icon-theme",
-                    "stars": 8235,
+                    "stars": 8242,
                     "topics": [
                       "icon-theme",
                       "icons",
@@ -1471,7 +1471,7 @@
                     "open_issues": 154,
                     "owner": "EliverLara",
                     "repo": "candy-icons",
-                    "stars": 1340,
+                    "stars": 1341,
                     "topics": [
                       "hacktoberfest",
                       "icons",
@@ -1763,7 +1763,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:53:46.216Z",
+    "last_updated": "2026-12-02T18:15:55.805Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome apps, extensions, modules, themes and tools for the KDE Desktop Environment.",
